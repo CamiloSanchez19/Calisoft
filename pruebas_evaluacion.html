@@ -1,0 +1,178 @@
+
+<!DOCTYPE HTML>
+<!--
+	Archivo: pruebas_evaluacion.html
+	Propósito: Contiene información sobre pruebas y evaluación de software (verificación y validación).
+	Comentarios: Usar esta página para documentar metodologías de prueba y resultados de evaluación.
+-->
+<html>
+	<head>
+		<title>Pruebas y Evaluación</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="stylesheet" href="assets/css/main.css" />
+		<link rel="icon" href="images/icono.jpg" type="image/png">
+		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+	</head>
+	<body class="is-preload">
+		<div id="page-wrapper">
+
+			<!-- Header -->
+				<header id="header">
+					<h1 id="logo"><a href="index.html">CALISOFT</a></h1>
+					<nav id="nav">
+						<ul>
+							<li><a href="index.html">Inicio</a></li>
+							<li>
+								<a href="#">Normas</a>
+								<ul>
+									<li><a href="normas/ISO_25000.html">ISO/IEC 25000 (SQuaRE)</a></li>
+									<li><a href="normas/ISO_12207.html">ISO/IEC 12207</a></li>
+									<li><a href="normas/ISO_15504.html">ISO/IEC 15504 (SPICE)</a></li>
+									<li><a href="normas/IEEE_730.html">IEEE 730</a></li>
+								</ul>
+							</li>
+							<li>
+								<a href="#">Modelos</a>
+								<ul>
+									<li><a href="modelos/Modelo_McCall.html">Modelo McCall (1977)</a></li>
+									<li><a href="modelos/Modelo_Boehm.html">Modelo Boehm</a></li>
+									<li><a href="modelos/Modelo_9126.html">Modelo ISO/IEC 9126</a></li>
+									<li><a href="modelos/Modelo_Dromey.html">Modelo Dromey</a></li>
+								</ul>
+							</li>
+							<li>
+								<a href="#">Estandares</a>
+								<ul>
+									<li><a href="estandares/ISO_25010.html">ISO/IEC 25010</a></li>
+									<li><a href="estandares/IEEE_829.html">IEEE 829</a></li>
+									<li><a href="estandares/IEEE_1061.html">IEEE 1061</a></li>
+									<li><a href="estandares/ISO_9001.html">ISO 9001</a></li>
+								</ul>
+							</li>
+							<li><a href="Codigo.html">Código y Programación</a></li>
+							<li><a href="pruebas_evaluacion.html">Pruebas y Evaluación</a></li>
+							<li><a href="Conclusiones.html">Conclusiones</a></li>
+							<li><a href="Recomendaciones.html">Recomendaciones</a></li>
+						</ul>
+					</nav>
+				</header>
+
+			<!-- Main -->
+				<div id="main" class="wrapper style1">
+					<div class="container">
+						<header class="major">
+							<h2>Pruebas y Evaluación</h2>
+							<p>Probar es asegurar la calidad antes de entregar valor</p>
+						</header>
+
+						<!-- Content -->
+							<section id="content">
+								<a href="#" class="image fit"><img src="" alt="" /></a>
+								<h3>Tipos principales de pruebas</h3>
+								<p>Las pruebas son esenciales para garantizar que el software cumple con los requisitos establecidos y funciona correctamente bajo distintas condiciones. A través de ellas se validan aspectos como rendimiento, seguridad y usabilidad, asegurando la satisfacción del usuario final.</p>
+								<ul>
+									<li>Pruebas unitarias: Verifican el correcto funcionamiento de las partes individuales del código, asegurando que cada módulo cumpla con su propósito.</li>
+									<li>Pruebas de integración: Evalúan la interacción entre componentes o módulos del sistema para detectar errores en la comunicación entre ellos.</li>
+									<li>Pruebas funcionales: Comprobar que el sistema realiza las funciones esperadas y cumple con los requerimientos definidos.</li>
+									<li>Pruebas de rendimiento: Miden la velocidad, estabilidad y capacidad de respuesta del sistema en condiciones de carga.</li>
+									<li>Pruebas de seguridad: Evalúan la protección del sistema frente a vulnerabilidades, ataques o accesos no autorizados.</li>
+									<li>Pruebas de usabilidad: Determinan la facilidad de uso e interacción del software desde la perspectiva del usuario final.</li>
+								</ul>								
+								<h3>Evaluación y mejora continua</h3>
+								<p>Además, la automatización de pruebas permite optimizar el tiempo de ejecución y aumentar la cobertura de verificación, reduciendo errores humanos y costos de mantenimiento.</p>
+								<p>La evaluación final debe apoyarse en métricas de calidad, tales como:</p>
+								<ul>
+									<li>Densidad de defectos (errores por módulo o líneas de código)</li>
+									<li>Cobertura de código (porcentaje probado del sistema).</li>
+									<li>Tiempo medio de reparación de defectos (MTTR).</li>
+									<li>Tasa de éxito de las pruebas automatizadas.</li>
+								</ul>
+		<h3>Estrategia: Pirámide de Pruebas</h3>        
+        <div class="test-pyramid-container fade-up">
+            <div class="test-pyramid">
+                <div class="pyramid-tier tier-unit">
+                    Pruebas Unitarias (más numerosas)
+                </div>
+                <div class="pyramid-tier tier-integration">
+                    Pruebas de Integración
+                </div>
+                <div class="pyramid-tier tier-service">
+                    Pruebas de Servicio/API
+                </div>
+                <div class="pyramid-tier tier-ui">
+                    Pruebas de UI/End-to-End (menos numerosas)
+                </div>
+            </div>
+        </div>
+
+        <h3>Métricas de Calidad</h3>
+        <div class="quality-metrics">
+            <div class="metric-card fade-up">
+                <h3>Densidad de Defectos</h3>
+                <div class="metric-value">0.05</div>
+                <p>Errores por cada 100 líneas de código</p>
+            </div>
+            
+            <div class="metric-card fade-up">
+                <h3>Cobertura de Código</h3>
+                <div class="metric-value">85%</div>
+                <p>Porcentaje probado del sistema</p>
+            </div>
+            
+            <div class="metric-card fade-up">
+                <h3>MTTR</h3>
+                <div class="metric-value">4h</div>
+                <p>Tiempo medio de reparación</p>
+            </div>
+            
+            <div class="metric-card fade-up">
+                <h3>Éxito de Automatización</h3>
+                <div class="metric-value">92%</div>
+                <p>Tasa de éxito de pruebas automatizadas</p>
+            </div>
+        </div>
+        
+        <div class="code-sample fade-up">
+            <pre><code>// Ejemplo de prueba unitaria en JavaScript
+describe('Calculator', () => {
+  it('should add two numbers correctly', () => {
+    const calc = new Calculator();
+    expect(calc.add(2, 3)).toEqual(5);
+  });
+  
+  it('should subtract two numbers correctly', () => {
+    const calc = new Calculator();
+    expect(calc.subtract(5, 3)).toEqual(2);
+  });
+});</code></pre>
+        </div>
+								
+								<h3>Conclusión</h3>
+								<p>Las pruebas y la evaluación continua son pilares fundamentales del aseguramiento de la calidad. Permiten detectar fallos antes de la entrega, optimizar el rendimiento y garantizar un producto confiable y estable. Un software sin pruebas es un producto sin control ni garantía.</p>
+							</section>
+
+					</div>
+				</div>
+
+			<!-- Footer -->
+				<footer id="footer">
+					<ul class="copyright">
+						<li>&copy; Camilo Andres Sánchez Roncancio | Calidad de Software CUN - Todos los derechos reservados.</li>
+					</ul>
+				</footer>
+
+		</div>
+
+		<!-- Scripts -->
+			<script src="assets/js/jquery.min.js"></script>
+			<script src="assets/js/jquery.scrolly.min.js"></script>
+			<script src="assets/js/jquery.dropotron.min.js"></script>
+			<script src="assets/js/jquery.scrollex.min.js"></script>
+			<script src="assets/js/browser.min.js"></script>
+			<script src="assets/js/breakpoints.min.js"></script>
+			<script src="assets/js/util.js"></script>
+			<script src="assets/js/main.js"></script>
+
+	</body>
+</html>

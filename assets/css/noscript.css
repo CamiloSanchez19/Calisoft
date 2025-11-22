@@ -1,0 +1,16 @@
+
+
+/* Loader */
+
+	body.landing.is-preload:before {
+		display: none;
+	/*
+		Archivo: assets/css/noscript.css
+		Propósito: Estilos aplicados cuando JavaScript está deshabilitado (noscript).
+		Comentarios: Mantener para accesibilidad y degradado seguro sin JS.
+	*/
+
+
+
+		display: none;
+	}
